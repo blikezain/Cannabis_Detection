@@ -1,0 +1,7 @@
+*.dataset of cannabis
+*.dataset_augmented
+*.dataset_prepared
+*.pt
+*.JPG
+*.jpeg
+*.cache
